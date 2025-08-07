@@ -12,7 +12,7 @@ public class Combatant {
     public List<String> listeDeMatch;
     private float poid;
     public List<String> ListeTitre;
-
+    private LigueDeCombat sonLigue;
     public Combatant(int id, String nom, String prenom, String nomDeCombattant, float poid) {
         this.id = String.valueOf(id);
         this.nom = nom;
@@ -20,6 +20,18 @@ public class Combatant {
         this.nomDeCombattant = nomDeCombattant;
         this.poid = poid;
         ListeTitre = new ArrayList<>();
+    }
+
+    public Combatant(String id, String nom, String prenom, String nomDeCombattant, int nombreDeCombat, int nombreDeVictoir, int nombreDeDefaite, float poid, LigueDeCombat sonLigue) {
+        this.id = id;
+        this.nom = nom;
+        this.prenom = prenom;
+        this.nomDeCombattant = nomDeCombattant;
+        this.nombreDeCombat = nombreDeCombat;
+        this.nombreDeVictoir = nombreDeVictoir;
+        NombreDeDefaite = nombreDeDefaite;
+        this.poid = poid;
+        this.sonLigue = sonLigue;
     }
 
     public void setNombreDeCombat(int nombreDeCombat) {
